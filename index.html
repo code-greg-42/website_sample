@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parseroot Labs — Applied research</title>
+  <meta name="description" content="Parseroot Labs is an applied research studio designing infrastructure for coordination — the systems through which we play, plan, and build a future together." />
+  <meta name="theme-color" content="#08110b" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#efece2" media="(prefers-color-scheme: light)" />
+
+  <meta property="og:title" content="Parseroot Labs" />
+  <meta property="og:description" content="An applied research studio designing infrastructure for coordination — the systems through which we play, plan, and build a future together." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('pr_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = stored || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (_) { /* no-op */ }
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="shell">
+      <a class="wordmark" href="/" aria-label="Parseroot Labs — home">
+        <svg class="wordmark__mark" viewBox="0 0 14 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect class="m-node" x="6" y="0" width="2" height="2" />
+          <path  class="m-line" d="M 7 2 L 7 7" />
+          <rect class="m-node" x="6" y="7" width="2" height="3" />
+          <path  class="m-line" d="M 7 10 L 7 13 L 2 13 L 2 16" />
+          <path  class="m-line" d="M 7 10 L 7 13 L 12 13 L 12 16" />
+          <rect class="m-node" x="1" y="16" width="2" height="2" />
+          <rect class="m-node" x="11" y="16" width="2" height="2" />
+        </svg>
+        <span class="wordmark__text">
+          <span class="full">Parseroot</span> <span class="dim">Labs</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#now">Present</a>
+        <a href="#future">Future</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================  HERO  ========================= -->
+    <section class="hero shell">
+      <p class="eyebrow reveal" data-delay="1">Applied Research Studio · Est. 2023</p>
+
+      <h1 class="hero__title reveal" data-delay="2">
+        Studying the systems<br>of <em>what comes next.</em>
+      </h1>
+
+      <p class="hero__lede reveal" data-delay="3">
+        Parseroot Labs is an applied research studio exploring how emerging technologies can be used to improve how people coordinate, work, and build together.
+
+We focus on what isn't quite possible yet—mapping ideas, testing assumptions, and preparing for when the underlying technology is ready.
+      </p>
+
+      <figure class="tree-figure reveal" data-delay="5">
+        <svg class="block-tree" viewBox="0 0 280 232" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+          <!-- Horizon (subtle ground line) -->
+          <line class="horizon" x1="20" y1="120" x2="260" y2="120" />
+
+          <!-- Apex leaves -->
+          <rect class="node" x="136" y="4"   width="8" height="8" />
+          <rect class="node" x="105" y="22"  width="6" height="6" />
+          <rect class="node" x="169" y="22"  width="6" height="6" />
+
+          <!-- Branches: leaves to trunk top -->
+          <path class="branch" d="M 140 12 L 140 56" />
+          <path class="branch" d="M 108 28 L 108 44 L 140 44" />
+          <path class="branch" d="M 172 28 L 172 44 L 140 44" />
+
+          <!-- Trunk -->
+          <rect class="node" x="134" y="56" width="12" height="60" />
+
+          <!-- Trunk → main roots -->
+          <path class="branch" d="M 140 116 L 140 132 L 78 132" />
+          <path class="branch" d="M 140 116 L 140 132 L 202 132" />
+          <rect class="node" x="74"  y="128" width="8" height="8" />
+          <rect class="node" x="198" y="128" width="8" height="8" />
+
+          <!-- Main roots → secondary roots -->
+          <path class="branch" d="M 78 136 L 78 162 L 44 162 L 44 178" />
+          <path class="branch" d="M 78 136 L 78 162 L 112 162 L 112 178" />
+          <path class="branch" d="M 202 136 L 202 162 L 168 162 L 168 178" />
+          <path class="branch" d="M 202 136 L 202 162 L 236 162 L 236 178" />
+          <rect class="node" x="41"  y="178" width="6" height="6" />
+          <rect class="node" x="109" y="178" width="6" height="6" />
+          <rect class="node" x="165" y="178" width="6" height="6" />
+          <rect class="node" x="233" y="178" width="6" height="6" />
+
+          <!-- Secondary roots → terminals -->
+          <path class="branch" d="M 44 184 L 44 210 L 28 210 L 28 224" />
+          <path class="branch" d="M 44 184 L 44 210 L 60 210 L 60 224" />
+          <path class="branch" d="M 112 184 L 112 210 L 96 210 L 96 224" />
+          <path class="branch" d="M 112 184 L 112 210 L 128 210 L 128 224" />
+          <path class="branch" d="M 168 184 L 168 210 L 152 210 L 152 224" />
+          <path class="branch" d="M 168 184 L 168 210 L 184 210 L 184 224" />
+          <path class="branch" d="M 236 184 L 236 210 L 220 210 L 220 224" />
+          <path class="branch" d="M 236 184 L 236 210 L 252 210 L 252 224" />
+
+          <!-- Terminal nodes -->
+          <rect class="node"           x="26"  y="224" width="4" height="4" />
+          <rect class="node"           x="58"  y="224" width="4" height="4" />
+          <rect class="node"           x="94"  y="224" width="4" height="4" />
+          <rect class="node node--alive" x="126" y="224" width="4" height="4" />
+          <rect class="node"           x="150" y="224" width="4" height="4" />
+          <rect class="node"           x="182" y="224" width="4" height="4" />
+          <rect class="node"           x="218" y="224" width="4" height="4" />
+          <rect class="node"           x="250" y="224" width="4" height="4" />
+        </svg>
+        <figcaption class="tree-figure__caption">Fig. 01 · The visible &amp; the underneath</figcaption>
+      </figure>
+    </section>
+
+    <!-- =========================  NOW · RESEARCH  ========================= -->
+    <section id="now" class="section">
+      <div class="shell">
+        <div class="section__grid">
+          <div class="section__lead">
+            <p class="section__label section__label--status">
+              <span class="status-dot status-dot--active" aria-hidden="true"></span>
+              Now · Research
+            </p>
+            <h2 class="section__title">First, we <em>study.</em></h2>
+          </div>
+          <div class="section__body">
+            <!-- Placeholder copy — replace with your own. -->
+            <p>
+              Most of what we're interested in building depends on capabilities that are still evolving.
+
+So for now, the work is research.
+            </p>
+            <p>
+              We explore how advances in areas like augmented reality, AI, and distributed systems might change the way people interact with work and with each other. The goal is to understand what becomes possible—and what becomes useful—before it arrives.
+            </p>
+            <p>
+              Progress is deliberate and often quiet. We publish when there's something worth sharing.
+            </p>
+
+            <div class="section__meta">
+              <span><strong>Status</strong> Active</span>
+              <span><strong>Phase</strong> Research</span>
+              <span><strong>Focus</strong> Emerging Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================  FUTURE · BUILDING  ========================= -->
+    <section id="future" class="section">
+      <div class="shell">
+        <div class="section__grid">
+          <div class="section__lead">
+            <p class="section__label section__label--status">
+              <span class="status-dot status-dot--future" aria-hidden="true"></span>
+              Future · Building
+            </p>
+            <h2 class="section__title">Then, we <em>build.</em></h2>
+          </div>
+          <div class="section__body">
+            <!-- Placeholder copy — replace with your own. -->
+            <p>
+              When certain technologies hit their necessary thresholds, we build.
+            </p>
+            <p>
+              The aim is not to ship products, but to create
+<span class="lift">systems that expand what's possible for humanity to achieve</span>.
+            </p>
+
+            <div class="section__meta">
+              <span><strong>Status</strong> Long-horizon</span>
+              <span><strong>Phase</strong> Building</span>
+              <span><strong>Trigger</strong> Tech readiness</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================  CONTACT  ========================= -->
+    <section id="contact" class="contact">
+      <div class="shell">
+        <p class="contact__lede">For inquiries</p>
+        <a class="contact__email" href="mailto:hello@parseroot.com">hello@parseroot.com</a>
+        <p class="contact__note">Emails are not actively monitored. Please allow adequate time for responses.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="site-footer__left">
+        <span>© 2026 Parseroot Labs</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>Applied research studio</span>
+      </div>
+      <div class="site-footer__right">
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

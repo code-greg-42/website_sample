@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+  <style>
+    .n { fill: #0e1612; }
+    .l { stroke: #2a4d36; stroke-width: 0.7; fill: none; }
+    @media (prefers-color-scheme: dark) {
+      .n { fill: #e6e3d5; }
+      .l { stroke: #7aa589; }
+    }
+  </style>
+  <rect class="n" x="9" y="1"  width="2" height="2"/>
+  <path class="l" d="M 10 3 L 10 7"/>
+  <rect class="n" x="9" y="7"  width="2" height="4"/>
+  <path class="l" d="M 10 11 L 10 14 L 4 14 L 4 17"/>
+  <path class="l" d="M 10 11 L 10 14 L 16 14 L 16 17"/>
+  <rect class="n" x="3" y="17" width="2" height="2"/>
+  <rect class="n" x="15" y="17" width="2" height="2"/>
+</svg>
